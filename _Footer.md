@@ -1,1 +1,1 @@
-&copy; WC MPesa 2018
+&copy; WC MPesa 2018 - <a href="https://mauko.co.ke/">Mauko</a> by Design
